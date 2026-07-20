@@ -67,16 +67,112 @@ Dua Puluh Juli adalah halaman baru, tapi juga arsip lama. Ia menandai bahwa hidu
     content: `Ada perempuan yang wajahnya paling rupawan, tapi cantiknya bukan hanya di garis senyum atau sorot mata yang menawan. Cantiknya ada di cara ia menata kata, membuat kalimat sederhana jadi terasa seperti doa, membuat ruang yang biasa jadi terasa istimewa.
 
 Ia berjalan dengan langkah yang tenang, namun setiap jejaknya meninggalkan kesan yang sulit dilupakan. Ada kelembutan yang lahir dari caranya merawat hal kecil, ada keberanian yang tumbuh dari setiap pilihan yang ia ambil, dan ada ketulusan yang membuat dunia seakan berhenti sejenak untuk mendengarkan.
-
+    
 Cantiknya bukan sekadar rupa, melainkan harmoni yang menyentuh hati; sebuah keindahan yang tidak bisa diukur oleh mata, hanya bisa dirasakan oleh jiwa yang beruntung berada di dekatnya.`,
   },
 ];
 
 // State Awal untuk Guestbook (Menggunakan X dan Y pixel agar persisi saat di-drag)
 const INITIAL_GUESTBOOK = [
-  { id: '1', author: 'Ian', message: 'This space is specially made for you. I hope you love it as much as I loved making it! 🤍', time: 'Just now', x: 20, y: 20, rotate: -2 },
-  { id: '2', author: 'Lira', message: 'So happy for both of you, wishing you all the best!', time: '2 hours ago', x: 300, y: 80, rotate: 3 },
-  { id: '3', author: 'Amal', message: 'This is so beautiful, rooting for you two!', time: '5 hours ago', x: 550, y: 40, rotate: -4 },
+  {
+    id: '1',
+    author: 'HAPPY BIRTHDAY',
+    message: 'semoga yang disemogakan tersemoga amen gbu',
+    time: 'Just now',
+    x: 30,
+    y: 20,
+    rotate: -3,
+  },
+  {
+    id: '2',
+    author: 'Happy Birthday!',
+    message: 'Happy birthday! Thank you for being such a wonderful person. Hope this new chapter of your life is your best one yet',
+    time: 'Just now',
+    x: 320,
+    y: 40,
+    rotate: 2,
+  },
+  {
+    id: '3',
+    author: '🎂',
+    message: 'happy birthdaaay, Widi. you’re a good person and deserve all the love in this world, so im wishing you all the best wisheess. may you surrounded by all the good things and good people. may you always find peace in your heart and may you always be happy. do something you like that can bring happiness towards you yaa =D',
+    time: 'Just now',
+    x: 620,
+    y: 10,
+    rotate: -4,
+  },
+  {
+    id: '4',
+    author: 'Happiest Birthday!',
+    message: 'Yeaaay semoga semua yang kamu impikan terlaksana. Sukses, sehat, dan bahagia selalu. Jugaaa dilancarkan serta dimudahkan dalam segala hal. Aamiin! Wishing you all the best!',
+    time: 'Just now',
+    x: 930,
+    y: 50,
+    rotate: 3,
+  },
+  {
+    id: '5',
+    author: 'Be happy on your special day!',
+    message: 'Happiest birthday, Widi. Thank you for surviving this far. I wish you well in this life. Have a great journey.',
+    time: 'Just now',
+    x: 1200,
+    y: 30,
+    rotate: -2,
+  },
+  {
+    id: '6',
+    author: 'HAPPY BDAYYY',
+    message: 'HAPPY BIRTHDAY DAY YAAAA WISH U ALL THE BEST BEST BEST LAH, SEMOGA KEDEPANNY TERUS HAPPYYY SEDIH DIKIT DIKIT SISANY HAPPPYYYYYY.',
+    time: 'Just now',
+    x: 80,
+    y: 320,
+    rotate: 1,
+  },
+  {
+    id: '7',
+    author: 'Happy, healthy, wonderful birthday to you, Widi!',
+    message: 'A wish for you on your special day, whatever you ask may you receive, whatever you seek may you find, whatever you wish may it be fulfilled on this special day and always.',
+    time: 'Just now',
+    x: 380,
+    y: 300,
+    rotate: -1,
+  },
+  {
+    id: '8',
+    author: 'To Widi',
+    message: 'Selamat ulang tahun kak widi, panjang umur selalu, sehat selalu, rezekinya lancar terus dan bahagiaa selalu, apapun yang di semogakan tercapai, hidup bahagiaaa dan di permudah segala urusannya, Aminnnn',
+    time: 'Just now',
+    x: 690,
+    y: 340,
+    rotate: 4,
+  },
+  {
+    id: '9',
+    author: 'hbd',
+    message: 'happy birthday!! semoga selalu lancar dalam hal apapun, semoga kedepannya selalu lebih baikk.',
+    time: 'Just now',
+    x: 980,
+    y: 310,
+    rotate: -3,
+  },
+  {
+    id: '10',
+    author: "Widi's Special Day!",
+    message: `HIII WIDIII HAPPY BIRTHDAY!!!! 🎂 🎈 Wishing you a year filled with happiness, good health, endless opportunities, and beautiful memories. May all your dreams and goals come true, and i always hope that you always be surrounded by people who love and support you. Don't be hard to yourself and thank you for being born, Widi! Have the happiest birthday ever! 🎂💖`,
+    time: 'Just now',
+    x: 1280,
+    y: 280,
+    rotate: 2,
+  },
+  {
+    id: '11',
+    author: 'selamat ulang tahun, widi! ',
+    message: 'haii cayangku,widi, feel so blessed seeing you this much far. selamat ulang tahun ya! sebelum berdoa, aku mau ucapin terima kasih banyak sudah memilih untuk selalu bertahan, berusaha, dan menjalani kehidupan dengan segala huru hara nya sampai dengan hari ini. aku sangat yakin, menjadi dirimu bukanlah hal yang mudah, banyak hal yang sudah kamu lewati and u did a great job, my baby, widi, im so proud of you. semoga kamu selalu sehat, panjang bahagia, nasimu selalu hangat, mam kamu selalu enyak, semoga dimudahkan segala rezeki nya dalam bentuk kebaikan apapun, dan seluruh baik baik menyertaimu bersama perlindungan tuhan setiap waktu, aamiin. bertahan untuk hari hari berikutnya yaa, sayang, hidup untuk sekali, berkali kali lagi 🌻✨',
+    time: 'Just now',
+    x: 540,
+    y: 600,
+    rotate: -2,
+  },
 ];
 
 const STICKY_COLORS = ['bg-[#FEF08A]', 'bg-[#BFDBFE]', 'bg-[#FBCFE8]', 'bg-[#BBF7D0]'];
@@ -259,7 +355,7 @@ export default function LettersPage() {
                 transition={{ delay: 0.2, duration: 0.8 }}
                 className="text-zinc-500 mb-16 text-lg"
               >
-                10 letters I never quite had the chance to read out loud.
+                5 letters I never quite had the chance to read out loud.
               </motion.p>
               
               <motion.div
